@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">my huella de carbono</string>
+    <string name="cu_l_es_tu_huella_de_carbono">¿Cuál es tu huella de carbono?</string>
+    <string name="calcular">CALCULAR</string>
+    <string name="comidas">Comidas</string>
+    <string name="cu_ntas_comidas_consumes_al_d_a">¿Cuántas comidas consumes al día?</string>
+    <string name="alimentaci_n">Alimentación</string>
+    <string name="kwh">kWh</string>
+    <string name="cu_nta_energ_a_consumes_por_d_a">¿Cuánta energía consumes por día?</string>
+    <string name="energ_a">Energía</string>
+    <string name="km">Km</string>
+    <string name="cu_ntos_kil_metros_recorres_en_auto_al_d_a">¿Cuántos kilómetros recorres en auto al día?</string>
+    <string name="transporte">Transporte</string>
+    <string name="cual_es_la_huella_de_carbono">¿cual es la huella de carbono?</string>
+    <string name="cual_es_tu_huella_de_carbon">¿cual es tu huella de carbon?</string>
+    <string name="cuantos_kilometros_recorres_por_dia">¿cuantos kilometros recorres por dia ?</string>
+    <string name="cuanta_energia_consumes_por_dia">¿cuanta energia consumes por dia?</string>
+    <string name="cuanta_comida_consumes_por_dia">¿cuanta comida consumes por dia?</string>
+    <string name="ver_historial">VER HISTORIAL</string>
+    <string name="resultado_0_kg_co">Resultado: 0 kg CO₂</string>
+</resources>

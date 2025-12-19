@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".controller.MainActivity">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cual_es_tu_huella_de_carbon"
+        android:textSize="20dp"
+        android:layout_marginTop="40dp"
+        android:layout_gravity="center" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cuantos_kilometros_recorres_por_dia"
+        android:textSize="20sp"
+        android:layout_marginTop="40dp"
+        android:layout_gravity="center" />
+
+    <EditText
+        android:id="@+id/edtkm"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:hint="@string/km"
+        android:layout_marginTop="20dp"
+        />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cuanta_energia_consumes_por_dia"
+        android:textSize="20sp"
+        android:layout_marginTop="40dp"
+        android:layout_gravity="center" />
+
+    <EditText
+        android:id="@+id/edtKwh"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:hint="@string/kwh"
+        android:layout_marginTop="20dp"
+        tools:ignore="LabelFor" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cuanta_comida_consumes_por_dia"
+        android:textSize="20sp"
+        android:layout_marginTop="40dp"
+        android:layout_gravity="center" />
+
+    <EditText
+        android:id="@+id/edtComida"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:hint="@string/comidas"
+        android:layout_marginTop="20dp"
+        tools:ignore="LabelFor" />
+
+    <Button
+        android:id="@+id/btnCalcular"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="150dp"
+        android:text="@string/calcular" />
+
+    <Button
+        android:id="@+id/btnVerDatos"
+        android:text="@string/ver_historial"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"/>
+
+    <TextView
+        android:id="@+id/txtResultado"
+        android:text="@string/resultado_0_kg_co"
+        android:textSize="18sp"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+</LinearLayout>
